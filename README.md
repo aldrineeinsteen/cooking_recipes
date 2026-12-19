@@ -1,8 +1,8 @@
 # Cooking Recipes
 
-56 home recipes, mostly Tamil and South Indian, with some British baking and a few western mains. Each recipe is one Markdown file under [`recipes/`](recipes/), and the ones converted from the original documents are worded exactly as written.
+66 home recipes, mostly Tamil and South Indian, with some British baking and a few western mains. Each recipe is one Markdown file under [`recipes/`](recipes/), and the ones converted from the original documents are worded exactly as written.
 
-**Jump to:** [Breakfast](#breakfast-guide) · [Lunch](#lunch-guide) · [Dinner](#dinner-guide) · [Quick weeknight](#quick-weeknight-guide) · [Weekend and guests](#weekend-and-guests-guide) · [Festival sweets](#festival-sweets-guide) · [Teatime](#teatime-guide) · [All recipes](#all-recipes)
+**Jump to:** [Breakfast](#breakfast-guide) · [Lunch](#lunch-guide) · [Wraps and sandwiches](#wraps-and-sandwiches-guide) · [Dinner](#dinner-guide) · [Quick weeknight](#quick-weeknight-guide) · [Weekend and guests](#weekend-and-guests-guide) · [Festival sweets](#festival-sweets-guide) · [Teatime](#teatime-guide) · [All recipes](#all-recipes)
 
 In the guides, pairings marked † are suggestions. Unmarked pairings come from the recipes themselves.
 
@@ -36,11 +36,27 @@ Rice, one gravy, one side. Rasam with rice comes from the recipes; the other com
 | With meat | [Chicken curry](recipes/meat-curries/chicken-curry.md) | [Parangikai kozhi varuval](recipes/dry-fries/parangikai-kozhi-varuval.md) |
 | With fish | [Thakkali rasam with toor dal](recipes/kuzhambu-and-rasam/thakkali-rasam-with-toor-dal.md) | [Tilapia fish puttu](recipes/dry-fries/tilapia-fish-puttu.md) |
 
+## Wraps and Sandwiches Guide
+
+| Recipe | Makes | Plan for |
+|---|---|---|
+| [Banging chicken wrap](recipes/wraps-and-sandwiches/banging-chicken-wrap.md) | 4 | 10–12 min in the air fryer |
+| [Banging chicken sandwich](recipes/wraps-and-sandwiches/banging-chicken-sandwich.md) | 2 | 10–12 min in the air fryer |
+| [Chicken keema wrap](recipes/wraps-and-sandwiches/chicken-keema-wrap.md) | 4 | About 25 min cooking |
+| [Chicken tikka sandwich](recipes/wraps-and-sandwiches/chicken-tikka-sandwich.md) | 2 | 30 min marinade, 10–12 min in the air fryer |
+| [Bombay vegetable sandwich](recipes/wraps-and-sandwiches/bombay-vegetable-sandwich.md) | 2 | A boiled potato |
+| [Egg and yogurt sandwich](recipes/wraps-and-sandwiches/egg-and-yogurt-sandwich.md) | 2 | 9–10 min to boil the eggs |
+| [Tuna and sweetcorn sandwich](recipes/wraps-and-sandwiches/tuna-and-sweetcorn-sandwich.md) | 2 | No cooking |
+| [Hummus and salad sandwich](recipes/wraps-and-sandwiches/hummus-and-salad-sandwich.md) | 2 | No cooking |
+
+Cook one batch of [banging chicken strips](recipes/snacks-and-grills/banging-chicken-strips.md) for four wraps or four sandwiches. They use Schwartz Air Fry Bangin' Chicken Seasoning.
+
 ## Dinner Guide
 
 - **Light:** [Thakkali rasam](recipes/kuzhambu-and-rasam/thakkali-rasam.md) with steamed rice, or on its own as a soup.
 - **With rice or roti:** [One-pot chicken chukka](recipes/dry-fries/chicken-chukka-one-pot.md).
 - **Curry night †:** [Chettinad chicken curry](recipes/meat-curries/chettinad-chicken-curry.md) or [goat curry](recipes/meat-curries/goat-curry.md) with rice.
+- **Air fryer curry:** [Banging chicken masala](recipes/meat-curries/banging-chicken-masala.md) with rice, roti or naan.
 - **Rasam and a dry fry †:** [Rasam](recipes/kuzhambu-and-rasam/thakkali-rasam.md) and rice with [chicken nei sukka](recipes/dry-fries/chicken-nei-sukka-pressure-cooker.md).
 - **Something western:** [Chicken stroganoff](recipes/western-mains/chicken-stroganoff.md) or [lazy pizza](recipes/western-mains/lazy-pizza.md).
 
@@ -118,6 +134,7 @@ Serve with [masala tea](recipes/drinks/masala-tea.md) † or the tea of your cho
 
 - [Asanam Style Chicken Curry](recipes/meat-curries/asanam-style-chicken-curry.md)
 - [Baked Butter Chicken](recipes/meat-curries/baked-butter-chicken.md)
+- [Banging Chicken Masala](recipes/meat-curries/banging-chicken-masala.md)
 - [Chettinad Chicken Curry](recipes/meat-curries/chettinad-chicken-curry.md)
 - [Chicken Curry](recipes/meat-curries/chicken-curry.md)
 - [GOAT Curry](recipes/meat-curries/goat-curry.md)
@@ -139,6 +156,7 @@ Serve with [masala tea](recipes/drinks/masala-tea.md) † or the tea of your cho
 
 ### Snacks and Grills
 
+- [Banging Chicken Strips](recipes/snacks-and-grills/banging-chicken-strips.md)
 - [Chicken Cutlet](recipes/snacks-and-grills/chicken-cutlet.md)
 - [Trekking Recipe](recipes/snacks-and-grills/coal-cooking-trekking.md)
 - [Authentic Indian KFC-Style Fried Chicken](recipes/snacks-and-grills/kfc-chicken.md)
@@ -162,6 +180,17 @@ Serve with [masala tea](recipes/drinks/masala-tea.md) † or the tea of your cho
 
 - [Easy Garlic Mayonnaise](recipes/chutneys-and-dips/garlic-mayo.md)
 - [Thakkali Chutney](recipes/chutneys-and-dips/thakkali-chutney.md)
+
+### Wraps and Sandwiches
+
+- [Banging Chicken Sandwich](recipes/wraps-and-sandwiches/banging-chicken-sandwich.md)
+- [Banging Chicken Wrap](recipes/wraps-and-sandwiches/banging-chicken-wrap.md)
+- [Bombay Vegetable Sandwich](recipes/wraps-and-sandwiches/bombay-vegetable-sandwich.md)
+- [Chicken Keema Wrap](recipes/wraps-and-sandwiches/chicken-keema-wrap.md)
+- [Chicken Tikka Sandwich](recipes/wraps-and-sandwiches/chicken-tikka-sandwich.md)
+- [Egg and Yogurt Sandwich](recipes/wraps-and-sandwiches/egg-and-yogurt-sandwich.md)
+- [Hummus and Salad Sandwich](recipes/wraps-and-sandwiches/hummus-and-salad-sandwich.md)
+- [Tuna and Sweetcorn Sandwich](recipes/wraps-and-sandwiches/tuna-and-sweetcorn-sandwich.md)
 
 ### Western Mains
 

@@ -20,6 +20,7 @@ One recipe per file: `recipes/<category>/<recipe-name>.md`
 - `kuzhambu-and-rasam/`: sambar, kuzhambu, rasam
 - `vegetable-sides/`: poriyal, erissery
 - `chutneys-and-dips/`
+- `wraps-and-sandwiches/`: wraps, rolls, sandwiches
 - `western-mains/`
 - `indian-sweets/`
 - `baking-and-chocolate/`
