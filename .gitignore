@@ -1,2 +1,4 @@
 dump/
 .DS_Store
+__pycache__/
+meal-plans/

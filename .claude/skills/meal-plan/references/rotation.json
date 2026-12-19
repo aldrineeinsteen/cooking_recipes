@@ -1,0 +1,400 @@
+{
+ "anchor": "2026-12-20",
+ "aisles": {
+  "Meat and fish": {
+   "chicken breast": "g",
+   "chicken curry pieces, bone-in": "g",
+   "chicken mince": "g",
+   "goat": "g",
+   "tilapia fillets": "g",
+   "tinned tuna": "tins"
+  },
+  "Eggs and dairy": {
+   "eggs": "",
+   "Greek yogurt": "g",
+   "milk": "ml"
+  },
+  "Vegetables and fruit": {
+   "Brussels sprouts": "g",
+   "butternut squash": "g",
+   "pumpkin": "g",
+   "sweet potatoes": "g",
+   "green beans": "g",
+   "spinach or rocket": "g",
+   "tomatoes": "",
+   "onions": "",
+   "red onions": "",
+   "cucumber": "",
+   "lettuce": "",
+   "carrots": "",
+   "spring onions": "",
+   "fruit": "portions"
+  },
+  "Bread, batter, tins and frozen": {
+   "wholemeal bread": "slices",
+   "large wraps": "",
+   "rotis": "",
+   "idli/dosa batter": "g",
+   "hummus": "g",
+   "sweetcorn": "g",
+   "cooked black-eyed beans": "g",
+   "frozen peas": "g",
+   "frozen mixed vegetables": "g",
+   "Schwartz Air Fry Bangin' Chicken Seasoning": "tbsp"
+  }
+ },
+ "herbs": "garlic, ginger, green chillies, curry leaves, coriander, mint, lemons",
+ "check_at_home": "rice, rava, toor dal, urad dal, chana dal, tamarind, desiccated coconut, dried red chillies, whole and ground spices, sambar ingredients, cooking oils, butter, ghee, mustard, sugar, baking soda",
+ "days": [
+  {
+   "meals": [
+    {
+     "recipes": [
+      "breakfast/scrambled-eggs"
+     ],
+     "with": "2 slices of wholemeal toast and 150 g Greek yogurt each",
+     "protein": 35
+    },
+    {
+     "recipes": [
+      "wraps-and-sandwiches/chicken-tikka-sandwich"
+     ],
+     "with": "",
+     "protein": 40
+    },
+    {
+     "recipes": [
+      "dry-fries/tilapia-fish-puttu",
+      "kuzhambu-and-rasam/thakkali-rasam-with-toor-dal",
+      "vegetable-sides/karley-kos-poriyal"
+     ],
+     "with": "a small portion of rice",
+     "protein": 45
+    }
+   ],
+   "buy": {
+    "eggs": 2,
+    "milk": 15,
+    "wholemeal bread": 4,
+    "Greek yogurt": 190,
+    "chicken breast": 125,
+    "tilapia fillets": 190,
+    "Brussels sprouts": 125,
+    "tomatoes": 2.1,
+    "onions": 1.1,
+    "red onions": 0.1,
+    "cucumber": 0.1,
+    "lettuce": 0.15,
+    "fruit": 2
+   },
+   "prep": "marinate the chicken tikka (or for at least 30 minutes tomorrow), and move the tilapia to the fridge if frozen"
+  },
+  {
+   "meals": [
+    {
+     "recipes": [
+      "breakfast/upma"
+     ],
+     "with": "2 boiled eggs and a glass of milk each",
+     "protein": 29
+    },
+    {
+     "recipes": [
+      "wraps-and-sandwiches/tuna-and-sweetcorn-sandwich"
+     ],
+     "with": "1 tin of tuna each, twice what the recipe uses",
+     "protein": 35
+    },
+    {
+     "recipes": [
+      "meat-curries/chicken-curry",
+      "vegetable-sides/butternut-squash-poriyal"
+     ],
+     "with": "a small portion of rice",
+     "protein": 40
+    }
+   ],
+   "buy": {
+    "eggs": 2,
+    "milk": 200,
+    "wholemeal bread": 2,
+    "Greek yogurt": 15,
+    "tinned tuna": 1,
+    "sweetcorn": 30,
+    "chicken curry pieces, bone-in": 250,
+    "butternut squash": 200,
+    "tomatoes": 1,
+    "onions": 2,
+    "red onions": 0.1,
+    "cucumber": 0.1,
+    "lettuce": 0.15,
+    "fruit": 2
+   },
+   "prep": "boil the eggs for breakfast, and move the curry chicken to the fridge if frozen"
+  },
+  {
+   "meals": [
+    {
+     "recipes": [
+      "breakfast/uthappam"
+     ],
+     "with": "150 g Greek yogurt and a glass of milk each",
+     "protein": 31
+    },
+    {
+     "recipes": [
+      "wraps-and-sandwiches/chicken-keema-wrap"
+     ],
+     "with": "100 g Greek yogurt each",
+     "protein": 38
+    },
+    {
+     "recipes": [
+      "kuzhambu-and-rasam/sambar",
+      "vegetable-sides/pumpkin-erissery"
+     ],
+     "with": "2 boiled eggs each and a small portion of rice. Make the erissery with the black-eyed beans",
+     "protein": 42
+    }
+   ],
+   "buy": {
+    "eggs": 2,
+    "milk": 200,
+    "idli/dosa batter": 250,
+    "frozen mixed vegetables": 50,
+    "Greek yogurt": 280,
+    "chicken mince": 100,
+    "large wraps": 1,
+    "frozen peas": 20,
+    "pumpkin": 175,
+    "cooked black-eyed beans": 45,
+    "carrots": 0.5,
+    "green beans": 40,
+    "tomatoes": 1,
+    "onions": 1.2,
+    "red onions": 0.12,
+    "cucumber": 0.12,
+    "lettuce": 0.25,
+    "fruit": 2
+   },
+   "prep": "cook the keema and chill it, and take the batter out if it is frozen"
+  },
+  {
+   "meals": [
+    {
+     "recipes": [
+      "breakfast/sweet-potato"
+     ],
+     "with": "2 boiled eggs and 150 g Greek yogurt each",
+     "protein": 29
+    },
+    {
+     "recipes": [
+      "wraps-and-sandwiches/hummus-and-salad-sandwich"
+     ],
+     "with": "150 g Greek yogurt and a glass of milk each",
+     "protein": 33
+    },
+    {
+     "recipes": [
+      "meat-curries/banging-chicken-masala"
+     ],
+     "with": "2 rotis and a side salad each",
+     "protein": 42
+    }
+   ],
+   "buy": {
+    "eggs": 2,
+    "milk": 200,
+    "sweet potatoes": 250,
+    "Greek yogurt": 310,
+    "wholemeal bread": 2,
+    "hummus": 30,
+    "spinach or rocket": 30,
+    "carrots": 0.5,
+    "chicken breast": 150,
+    "rotis": 2,
+    "tomatoes": 1.5,
+    "onions": 0.5,
+    "cucumber": 0.25,
+    "lettuce": 0.15,
+    "Schwartz Air Fry Bangin' Chicken Seasoning": 1.2,
+    "fruit": 2
+   },
+   "prep": "boil the eggs for breakfast, and move the chicken breast to the fridge if frozen"
+  },
+  {
+   "meals": [
+    {
+     "recipes": [
+      "breakfast/scrambled-eggs"
+     ],
+     "with": "2 slices of wholemeal toast and 150 g Greek yogurt each",
+     "protein": 35
+    },
+    {
+     "recipes": [
+      "wraps-and-sandwiches/banging-chicken-wrap"
+     ],
+     "with": "",
+     "protein": 41
+    },
+    {
+     "recipes": [
+      "meat-curries/goat-curry",
+      "vegetable-sides/karley-kos-poriyal"
+     ],
+     "with": "a small portion of rice",
+     "protein": 49
+    }
+   ],
+   "buy": {
+    "eggs": 2,
+    "milk": 15,
+    "wholemeal bread": 2,
+    "Greek yogurt": 175,
+    "chicken breast": 150,
+    "large wraps": 1,
+    "Schwartz Air Fry Bangin' Chicken Seasoning": 1,
+    "goat": 250,
+    "Brussels sprouts": 125,
+    "carrots": 0.25,
+    "tomatoes": 0.75,
+    "onions": 1.25,
+    "red onions": 0.12,
+    "cucumber": 0.12,
+    "lettuce": 0.25,
+    "fruit": 2
+   },
+   "prep": "move the goat and the chicken breast to the fridge if frozen"
+  },
+  {
+   "meals": [
+    {
+     "recipes": [
+      "breakfast/rava-idli"
+     ],
+     "with": "2 boiled eggs each",
+     "protein": 28
+    },
+    {
+     "recipes": [
+      "wraps-and-sandwiches/tuna-and-sweetcorn-sandwich"
+     ],
+     "with": "1 tin of tuna each, twice what the recipe uses",
+     "protein": 35
+    },
+    {
+     "recipes": [
+      "biryani/chicken-biryani"
+     ],
+     "with": "100 g Greek yogurt each, as cucumber raita",
+     "protein": 44
+    }
+   ],
+   "buy": {
+    "eggs": 2,
+    "Greek yogurt": 295,
+    "wholemeal bread": 2,
+    "tinned tuna": 1,
+    "sweetcorn": 30,
+    "chicken breast": 140,
+    "carrots": 0.25,
+    "tomatoes": 0.25,
+    "onions": 0.5,
+    "red onions": 0.1,
+    "cucumber": 0.35,
+    "lettuce": 0.15,
+    "fruit": 2
+   },
+   "prep": "boil the eggs for breakfast, and move the chicken breast to the fridge if frozen"
+  },
+  {
+   "meals": [
+    {
+     "recipes": [
+      "breakfast/uthappam"
+     ],
+     "with": "150 g Greek yogurt and a glass of milk each",
+     "protein": 31
+    },
+    {
+     "recipes": [
+      "wraps-and-sandwiches/chicken-tikka-sandwich"
+     ],
+     "with": "",
+     "protein": 40
+    },
+    {
+     "recipes": [
+      "dry-fries/tilapia-fish-puttu",
+      "kuzhambu-and-rasam/paruppu-kuzhambu"
+     ],
+     "with": "a small portion of rice and a side salad",
+     "protein": 53
+    }
+   ],
+   "buy": {
+    "milk": 200,
+    "idli/dosa batter": 250,
+    "frozen mixed vegetables": 50,
+    "Greek yogurt": 190,
+    "wholemeal bread": 2,
+    "chicken breast": 125,
+    "tilapia fillets": 190,
+    "tomatoes": 1.5,
+    "onions": 0.9,
+    "red onions": 0.1,
+    "cucumber": 0.25,
+    "lettuce": 0.3,
+    "fruit": 2
+   },
+   "prep": "marinate the chicken tikka (or for at least 30 minutes tomorrow), and move the tilapia and batter to the fridge if frozen"
+  },
+  {
+   "meals": [
+    {
+     "recipes": [
+      "wraps-and-sandwiches/egg-and-yogurt-sandwich"
+     ],
+     "with": "a glass of milk each",
+     "protein": 27
+    },
+    {
+     "recipes": [
+      "wraps-and-sandwiches/chicken-keema-wrap"
+     ],
+     "with": "100 g Greek yogurt each",
+     "protein": 38
+    },
+    {
+     "recipes": [
+      "dry-fries/parangikai-kozhi-varuval",
+      "kuzhambu-and-rasam/thakkali-rasam-with-toor-dal"
+     ],
+     "with": "100 g Greek yogurt each and a small portion of rice",
+     "protein": 41
+    }
+   ],
+   "buy": {
+    "eggs": 1.5,
+    "milk": 200,
+    "wholemeal bread": 2,
+    "Greek yogurt": 240,
+    "spring onions": 0.5,
+    "chicken mince": 100,
+    "large wraps": 1,
+    "frozen peas": 20,
+    "chicken breast": 115,
+    "pumpkin": 225,
+    "tomatoes": 1.4,
+    "onions": 0.8,
+    "red onions": 0.12,
+    "cucumber": 0.12,
+    "lettuce": 0.4,
+    "fruit": 2
+   },
+   "prep": "cook the keema and chill it, and boil the eggs for the breakfast sandwiches"
+  }
+ ]
+}

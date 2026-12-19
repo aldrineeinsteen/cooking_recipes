@@ -2,7 +2,7 @@
 
 66 home recipes, mostly Tamil and South Indian, with some British baking and a few western mains. Each recipe is one Markdown file under [`recipes/`](recipes/), and the ones converted from the original documents are worded exactly as written.
 
-**Jump to:** [Breakfast](#breakfast-guide) · [Lunch](#lunch-guide) · [Wraps and sandwiches](#wraps-and-sandwiches-guide) · [Dinner](#dinner-guide) · [Quick weeknight](#quick-weeknight-guide) · [Weekend and guests](#weekend-and-guests-guide) · [Festival sweets](#festival-sweets-guide) · [Teatime](#teatime-guide) · [All recipes](#all-recipes)
+**Jump to:** [Breakfast](#breakfast-guide) · [Lunch](#lunch-guide) · [Wraps and sandwiches](#wraps-and-sandwiches-guide) · [Dinner](#dinner-guide) · [Quick weeknight](#quick-weeknight-guide) · [Weekend and guests](#weekend-and-guests-guide) · [Festival sweets](#festival-sweets-guide) · [Teatime](#teatime-guide) · [Meal planner](#meal-planner) · [All recipes](#all-recipes)
 
 In the guides, pairings marked † are suggestions. Unmarked pairings come from the recipes themselves.
 
@@ -110,6 +110,18 @@ Serve with [masala tea](recipes/drinks/masala-tea.md) † or the tea of your cho
 | [Victorian pound cake](recipes/baking-and-chocolate/victorian-pound-cake.md) | 70–90 min |
 | [Chocolate cake](recipes/baking-and-chocolate/chocolate-cake.md) | 30–35 min |
 | [Chocolate chip cookies](recipes/baking-and-chocolate/chocolate-chip-cookies.md) | 10–12 min, after a recommended 30–60 min chill |
+
+## Meal Planner
+
+The repository includes `meal-plan`, a Claude skill that turns these recipes into a high-protein plan for any number of people and days, with scaled portions, evening prep and a shopping list.
+
+1. Clone this repository and start [Claude Code](https://claude.com/claude-code) in it.
+2. Type `/meal-plan 4 5` for 4 people and 5 days, or ask in your own words: "plan 3 days for 2 people, no pork".
+3. Your plan is saved in `meal-plans/current.md`, which git ignores, so it stays on your computer.
+
+For a scheduled evening brief, ask for "the meal-plan skill for 4 people and 4 days, with a shopping list". It uses a fixed menu rotation, so every evening agrees with the last.
+
+Afterwards, ask things like "what's for dinner tonight?", "show the shopping list" or "swap Thursday's dinner". Protein figures are estimates. The planner does not track allergens, so check the ingredients and packs yourself.
 
 ## All Recipes
 

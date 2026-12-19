@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-A personal cookbook in Markdown. There is no code, build or test step.
+A personal cookbook in Markdown, with a meal-planning skill. There is no build step.
 
 ## Rules
 
@@ -28,6 +28,13 @@ One recipe per file: `recipes/<category>/<recipe-name>.md`
 
 Add a new category only when a recipe fits none of these.
 
+## Meal planner
+
+- `.claude/skills/meal-plan/` is a general skill that anyone can use. Keep personal details, plans and household sizes out of it.
+- `meal-plans/current.md` is the current plan. It is personal and ignored by git.
+- `references/rotation.json` in the skill is the fixed menu used by scheduled briefs. Its shopping amounts are per person. Changing it, or its `anchor` date, changes everyone's current block.
+- After changing a plan, the catalogue or the script, run `python3 .claude/skills/meal-plan/scripts/meals.py check`.
+
 ## Recipe format
 
 - Filename: lowercase kebab-case, taken from the recipe's own title, such as `rava-idli.md`. Where two recipes share a name, add what differs, such as `chicken-chukka-one-pot.md`.
@@ -42,3 +49,4 @@ Add a new category only when a recipe fits none of these.
 2. Save it in the right category folder.
 3. Add it to "All Recipes" in `README.md`, and update the recipe count at the top.
 4. Add it to any meal guide it suits. Take times and servings from the recipe itself, and mark pairings the recipe does not mention with †.
+5. If it suits a meal plan, add it to `.claude/skills/meal-plan/references/recipes.md`. "Serves" there means people fed at a protein-rich portion.
