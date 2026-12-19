@@ -12,7 +12,7 @@ A personal cookbook in Markdown. There is no code, build or test step.
 
 One recipe per file: `recipes/<category>/<recipe-name>.md`
 
-- `breakfast/`: idli, uthappam, upma, paniyaram, toast, pancakes
+- `breakfast/`: idli, uthappam, upma, paniyaram, toast, pancakes, eggs, full English, sweet potato
 - `biryani/`: one-pot rice and meat dishes
 - `meat-curries/`: chicken and goat gravies
 - `dry-fries/`: chukka, sukka, varuval and other dry or semi-dry meat and fish dishes

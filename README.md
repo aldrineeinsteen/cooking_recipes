@@ -1,6 +1,6 @@
 # Cooking Recipes
 
-53 home recipes, mostly Tamil and South Indian, with some British baking and a few western mains. Each recipe is one Markdown file under [`recipes/`](recipes/), worded exactly as in the original document.
+56 home recipes, mostly Tamil and South Indian, with some British baking and a few western mains. Each recipe is one Markdown file under [`recipes/`](recipes/), and the ones converted from the original documents are worded exactly as written.
 
 **Jump to:** [Breakfast](#breakfast-guide) · [Lunch](#lunch-guide) · [Dinner](#dinner-guide) · [Quick weeknight](#quick-weeknight-guide) · [Weekend and guests](#weekend-and-guests-guide) · [Festival sweets](#festival-sweets-guide) · [Teatime](#teatime-guide) · [All recipes](#all-recipes)
 
@@ -16,6 +16,9 @@ In the guides, pairings marked † are suggestions. Unmarked pairings come from 
 | [Kuzhi paniyaram](recipes/breakfast/kuzhi-paniyaram.md) | You have batter and a paniyaram pan | Fermented batter | Coconut chutney, [tomato chutney](recipes/chutneys-and-dips/thakkali-chutney.md), or podi and ghee |
 | [Bombay toast](recipes/breakfast/bombay-toast.md) | You want something sweet from bread and eggs | Nothing ahead | Caster sugar, honey, maple syrup or banana |
 | [Fluffy pancakes](recipes/breakfast/pancakes.md) | You want a sweet batch of 6–8 | 5 min batter rest | Honey or fruit † |
+| [Scrambled eggs](recipes/breakfast/scrambled-eggs.md) | You want something fast and savoury | Nothing ahead; 2–3 min cooking | Buttered toast |
+| [Full English](recipes/breakfast/full-english.md) | You have time for a cooked breakfast | 13–15 min in the air fryer, eggs fried alongside | Toast, baked beans, brown sauce or ketchup |
+| [Sweet potato, Indian style](recipes/breakfast/sweet-potato.md) | You want something simple and lightly sweet | 2 whistles, or 15–20 min steaming | Sugar, with coconut and cardamom if you like |
 
 - **To drink:** [Masala tea](recipes/drinks/masala-tea.md) †
 - **Dosa with meat:** [Tirunelveli chicken tomato chops](recipes/dry-fries/tirunelveli-chicken-tomato-chops.md) is made for dosa and takes 28–30 minutes. The recipe advises against thin sambar with it.
@@ -97,9 +100,12 @@ Serve with [masala tea](recipes/drinks/masala-tea.md) † or the tea of your cho
 ### Breakfast
 
 - [Bombay Toast](recipes/breakfast/bombay-toast.md)
+- [Full English Breakfast](recipes/breakfast/full-english.md)
 - [Kuzhi Paniyaram](recipes/breakfast/kuzhi-paniyaram.md)
 - [Fluffy Pancakes](recipes/breakfast/pancakes.md)
 - [Rava Idli](recipes/breakfast/rava-idli.md)
+- [Scrambled Eggs](recipes/breakfast/scrambled-eggs.md)
+- [Sweet Potato (Indian Style)](recipes/breakfast/sweet-potato.md)
 - [Upma](recipes/breakfast/upma.md)
 - [Uthappam](recipes/breakfast/uthappam.md)
 
